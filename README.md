@@ -135,26 +135,6 @@ pip install -r requirements.txt
 
 ---
 
-## Start Jupyter Notebook
-
-```bash
-jupyter notebook
-```
-
----
-
-## Open Notebook Files
-
-Navigate to:
-
-```text
-notebooks/
-```
-
-Run notebooks task by task.
-
----
-
 # Outputs Generated
 
 - Cleaned datasets
