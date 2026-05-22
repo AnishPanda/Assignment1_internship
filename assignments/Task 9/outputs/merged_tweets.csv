@@ -1,0 +1,51 @@
+keyword,category,text,username,tweet_link,media_link,timestamp,likes,reposts
+AI generated videos,ai,Sample tweet about AI generated videos,user_75,https://twitter.com/post/7738,https://videos.com/video0.mp4,2026-05-20,4526,558
+AI generated videos,ai,Sample tweet about AI generated videos,user_100,https://twitter.com/post/8894,https://videos.com/video1.mp4,2026-05-20,997,893
+AI generated videos,ai,Sample tweet about AI generated videos,user_17,https://twitter.com/post/9179,https://videos.com/video2.mp4,2026-05-20,3582,953
+AI generated videos,ai,Sample tweet about AI generated videos,user_46,https://twitter.com/post/3732,https://videos.com/video3.mp4,2026-05-20,4292,277
+AI generated videos,ai,Sample tweet about AI generated videos,user_75,https://twitter.com/post/2319,https://videos.com/video4.mp4,2026-05-20,1649,417
+AI generated videos,ai,Sample tweet about AI generated videos,user_62,https://twitter.com/post/6519,https://videos.com/video5.mp4,2026-05-20,269,712
+AI generated videos,ai,Sample tweet about AI generated videos,user_58,https://twitter.com/post/4716,https://videos.com/video6.mp4,2026-05-20,2237,28
+AI generated videos,ai,Sample tweet about AI generated videos,user_75,https://twitter.com/post/8644,https://videos.com/video7.mp4,2026-05-20,347,977
+AI generated videos,ai,Sample tweet about AI generated videos,user_45,https://twitter.com/post/3416,https://videos.com/video8.mp4,2026-05-20,4308,496
+AI generated videos,ai,Sample tweet about AI generated videos,user_20,https://twitter.com/post/6763,https://videos.com/video9.mp4,2026-05-20,1188,953
+Robotics demos,robotics,Sample tweet about Robotics demos,user_76,https://twitter.com/post/4345,https://videos.com/video0.mp4,2026-05-20,4308,866
+Robotics demos,robotics,Sample tweet about Robotics demos,user_47,https://twitter.com/post/2508,https://videos.com/video1.mp4,2026-05-20,913,259
+Robotics demos,robotics,Sample tweet about Robotics demos,user_66,https://twitter.com/post/1320,https://videos.com/video2.mp4,2026-05-20,3814,477
+Robotics demos,robotics,Sample tweet about Robotics demos,user_22,https://twitter.com/post/8502,https://videos.com/video3.mp4,2026-05-20,630,805
+Robotics demos,robotics,Sample tweet about Robotics demos,user_38,https://twitter.com/post/2383,https://videos.com/video4.mp4,2026-05-20,4979,781
+Robotics demos,robotics,Sample tweet about Robotics demos,user_18,https://twitter.com/post/4415,https://videos.com/video5.mp4,2026-05-20,1823,917
+Robotics demos,robotics,Sample tweet about Robotics demos,user_73,https://twitter.com/post/5230,https://videos.com/video6.mp4,2026-05-20,722,298
+Robotics demos,robotics,Sample tweet about Robotics demos,user_64,https://twitter.com/post/2467,https://videos.com/video7.mp4,2026-05-20,639,866
+Robotics demos,robotics,Sample tweet about Robotics demos,user_56,https://twitter.com/post/3804,https://videos.com/video8.mp4,2026-05-20,253,131
+Robotics demos,robotics,Sample tweet about Robotics demos,user_70,https://twitter.com/post/6099,https://videos.com/video9.mp4,2026-05-20,4854,15
+Self-driving cars,self-driving,Sample tweet about Self-driving cars,user_1,https://twitter.com/post/8119,https://videos.com/video0.mp4,2026-05-20,4973,113
+Self-driving cars,self-driving,Sample tweet about Self-driving cars,user_49,https://twitter.com/post/8071,https://videos.com/video1.mp4,2026-05-20,694,269
+Self-driving cars,self-driving,Sample tweet about Self-driving cars,user_31,https://twitter.com/post/4537,https://videos.com/video2.mp4,2026-05-20,1330,704
+Self-driving cars,self-driving,Sample tweet about Self-driving cars,user_100,https://twitter.com/post/5926,https://videos.com/video3.mp4,2026-05-20,994,969
+Self-driving cars,self-driving,Sample tweet about Self-driving cars,user_10,https://twitter.com/post/3719,https://videos.com/video4.mp4,2026-05-20,3803,734
+Self-driving cars,self-driving,Sample tweet about Self-driving cars,user_20,https://twitter.com/post/8774,https://videos.com/video5.mp4,2026-05-20,1078,315
+Self-driving cars,self-driving,Sample tweet about Self-driving cars,user_61,https://twitter.com/post/9830,https://videos.com/video6.mp4,2026-05-20,2491,721
+Self-driving cars,self-driving,Sample tweet about Self-driving cars,user_60,https://twitter.com/post/9101,https://videos.com/video7.mp4,2026-05-20,853,199
+Self-driving cars,self-driving,Sample tweet about Self-driving cars,user_48,https://twitter.com/post/4496,https://videos.com/video8.mp4,2026-05-20,1236,813
+Self-driving cars,self-driving,Sample tweet about Self-driving cars,user_80,https://twitter.com/post/2742,https://videos.com/video9.mp4,2026-05-20,3822,930
+Sports highlights,sports,Sample tweet about Sports highlights,user_1,https://twitter.com/post/8763,https://videos.com/video0.mp4,2026-05-20,2463,365
+Sports highlights,sports,Sample tweet about Sports highlights,user_77,https://twitter.com/post/5941,https://videos.com/video1.mp4,2026-05-20,4199,718
+Sports highlights,sports,Sample tweet about Sports highlights,user_13,https://twitter.com/post/1688,https://videos.com/video2.mp4,2026-05-20,2969,317
+Sports highlights,sports,Sample tweet about Sports highlights,user_73,https://twitter.com/post/3925,https://videos.com/video3.mp4,2026-05-20,2719,862
+Sports highlights,sports,Sample tweet about Sports highlights,user_49,https://twitter.com/post/6002,https://videos.com/video4.mp4,2026-05-20,4032,683
+Sports highlights,sports,Sample tweet about Sports highlights,user_31,https://twitter.com/post/6197,https://videos.com/video5.mp4,2026-05-20,4938,36
+Sports highlights,sports,Sample tweet about Sports highlights,user_15,https://twitter.com/post/1245,https://videos.com/video6.mp4,2026-05-20,2579,960
+Sports highlights,sports,Sample tweet about Sports highlights,user_13,https://twitter.com/post/8328,https://videos.com/video7.mp4,2026-05-20,3933,419
+Sports highlights,sports,Sample tweet about Sports highlights,user_74,https://twitter.com/post/8303,https://videos.com/video8.mp4,2026-05-20,2538,743
+Sports highlights,sports,Sample tweet about Sports highlights,user_91,https://twitter.com/post/8124,https://videos.com/video9.mp4,2026-05-20,2819,417
+Semiconductor technology,semiconductor,Sample tweet about Semiconductor technology,user_36,https://twitter.com/post/9221,https://videos.com/video0.mp4,2026-05-20,956,266
+Semiconductor technology,semiconductor,Sample tweet about Semiconductor technology,user_22,https://twitter.com/post/5705,https://videos.com/video1.mp4,2026-05-20,2483,899
+Semiconductor technology,semiconductor,Sample tweet about Semiconductor technology,user_39,https://twitter.com/post/3857,https://videos.com/video2.mp4,2026-05-20,3230,794
+Semiconductor technology,semiconductor,Sample tweet about Semiconductor technology,user_16,https://twitter.com/post/4945,https://videos.com/video3.mp4,2026-05-20,3088,711
+Semiconductor technology,semiconductor,Sample tweet about Semiconductor technology,user_84,https://twitter.com/post/8603,https://videos.com/video4.mp4,2026-05-20,3407,984
+Semiconductor technology,semiconductor,Sample tweet about Semiconductor technology,user_39,https://twitter.com/post/9307,https://videos.com/video5.mp4,2026-05-20,1608,379
+Semiconductor technology,semiconductor,Sample tweet about Semiconductor technology,user_75,https://twitter.com/post/8378,https://videos.com/video6.mp4,2026-05-20,4453,862
+Semiconductor technology,semiconductor,Sample tweet about Semiconductor technology,user_79,https://twitter.com/post/9562,https://videos.com/video7.mp4,2026-05-20,2349,468
+Semiconductor technology,semiconductor,Sample tweet about Semiconductor technology,user_15,https://twitter.com/post/8175,https://videos.com/video8.mp4,2026-05-20,409,214
+Semiconductor technology,semiconductor,Sample tweet about Semiconductor technology,user_97,https://twitter.com/post/9803,https://videos.com/video9.mp4,2026-05-20,2792,832

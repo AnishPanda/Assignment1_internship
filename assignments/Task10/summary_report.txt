@@ -1,0 +1,65 @@
+
+========================================
+SOCIAL MEDIA DATA SUMMARY REPORT
+========================================
+
+----------------------------------------
+TOTAL VIDEOS COLLECTED
+----------------------------------------
+50
+
+----------------------------------------
+TOTAL UNIQUE CREATORS
+----------------------------------------
+37
+
+----------------------------------------
+MOST COMMON KEYWORDS
+----------------------------------------
+keyword
+AI generated videos         10
+Robotics demos              10
+Self-driving cars           10
+Sports highlights           10
+Semiconductor technology    10
+
+----------------------------------------
+AVERAGE ENGAGEMENT STATISTICS
+----------------------------------------
+Average Likes: 2511.36
+
+Average Reposts: 587.50
+
+----------------------------------------
+TOP PERFORMING POSTS
+----------------------------------------
+username                                        text  total_engagement
+ user_38           Sample tweet about Robotics demos              5760
+ user_75 Sample tweet about Semiconductor technology              5315
+ user_76           Sample tweet about Robotics demos              5174
+  user_1        Sample tweet about Self-driving cars              5086
+ user_75      Sample tweet about AI generated videos              5084
+
+----------------------------------------
+KEY OBSERVATIONS
+----------------------------------------
+
+1. Some keywords generated more content
+   than others.
+
+2. A few creators produced higher
+   engagement compared to others.
+
+3. Engagement distribution varies
+   significantly among posts.
+
+4. Duplicate data and missing values
+   were cleaned during preprocessing.
+
+5. Visualizations helped identify
+   keyword popularity and engagement
+   trends effectively.
+
+========================================
+END OF REPORT
+========================================

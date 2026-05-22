@@ -1,0 +1,6 @@
+INFO User logged in
+ERROR Database timeout
+WARNING Memory usage high
+ERROR Invalid credentials
+INFO User logged in
+INFO User logged in
